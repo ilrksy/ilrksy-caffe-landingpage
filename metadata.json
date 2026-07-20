@@ -1,0 +1,6 @@
+{
+  "name": "ILRKSY Cafe",
+  "description": "Artisan Bakery & Specialty Coffee Shop Landing Page with interactive GSAP horizontal scrolling showcase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

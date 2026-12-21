@@ -4,7 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ILRKSY Cafe | Artisan Bakery & Specialty Coffee Shop</title>
-  </head>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <meta name="theme-color" content="#3d281a">
+  <meta name="description" content="A bakery and specialty coffee page where vertical scrolling moves the product showcase sideways. The navigation and rotating type stay separate from the gallery timeline.">
+  <style>
+    /* Keyboard, touch and reading contrast */
+    :focus-visible {outline:3px solid #f4e4c7;outline-offset:3px;box-shadow:0 0 0 4px #3d281a}
+    ::selection {background:#3d281a;color:#f4e4c7}
+    :where(button:not(:disabled),select,summary) {cursor:pointer}
+    :where(a,button,input,textarea,select) {scroll-margin-block:5rem}
+    @media (max-width:640px) {input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select {font-size: max(16px,1em)}}
+    @media (prefers-reduced-motion:reduce) {
+      html {scroll-behavior:auto!important}
+      :where(button,a,input,nav,details), :where(button,a,nav) * {transition-duration:0s!important}
+      .animate-pulse,.animate-bounce,.animate-fade-rise,.animate-fade-rise-delay,.animate-fade-rise-delay-2 {animation:none!important}
+    }
+    h2 {text-wrap:balance} @media(max-width:540px){form button{min-height:44px} .pill-nav-container{max-width:100vw} textarea{line-height:1.6}}
+  </style>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

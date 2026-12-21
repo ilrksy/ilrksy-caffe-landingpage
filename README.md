@@ -17,6 +17,23 @@ A bakery and specialty coffee page where vertical scrolling moves the product sh
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![ILRKSY Café](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Start at the bakery introduction and scroll slowly into the product showcase.
+2. Continue scrolling to move through the horizontal gallery.
+3. Reverse direction and follow the last item back to the main page.
+
+<!-- /tour -->
+
 ---
 
 ## Quick start
